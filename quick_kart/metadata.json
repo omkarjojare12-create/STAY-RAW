@@ -1,0 +1,5 @@
+{
+  "name": "STAY RAW",
+  "description": "A fully functional mobile-first E-commerce web application for the STAY RAW clothing brand, built with PHP and Tailwind CSS. It features a clean user interface, AJAX-powered operations, and a comprehensive admin panel.",
+  "requestFramePermissions": []
+}
